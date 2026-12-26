@@ -1,0 +1,18 @@
+{
+  "name": "focus-blocker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome extension that blocks distracting sites (Facebook…) and shows a motivational banner instead.",
+  "license": "MIT",
+  "repository": "github:hmit208/focus-blocker",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "zip": "pnpm build && rm -f focus-blocker.zip && cd extension && zip -r ../focus-blocker.zip . -x '.*'"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "typescript": "^7.0.2"
+  }
+}

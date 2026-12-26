@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <title>Tập trung nào! 🎯</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #fff;
+        background: linear-gradient(135deg, #1e3a8a 0%, #7c3aed 55%, #db2777 100%);
+      }
+      main { max-width: 720px; text-align: center; }
+      .emoji { font-size: 64px; }
+      h1 { font-size: 40px; margin: 8px 0 32px; }
+      #quote { font-size: 26px; line-height: 1.5; margin: 0; font-weight: 500; }
+      #author { margin-top: 12px; opacity: 0.8; font-style: italic; }
+      button {
+        margin-top: 32px; padding: 10px 20px; font: inherit; font-size: 15px;
+        color: #fff; background: rgba(255, 255, 255, 0.18);
+        border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 999px; cursor: pointer;
+      }
+      button:hover { background: rgba(255, 255, 255, 0.28); }
+      .stats { margin-top: 40px; opacity: 0.75; font-size: 14px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="emoji">💪</div>
+      <h1>Quay lại làm việc thôi!</h1>
+      <p id="quote"></p>
+      <div id="author"></div>
+      <button id="next" type="button">Thêm một câu nữa ✨</button>
+      <p class="stats">Hôm nay bạn đã kìm lòng được <strong id="count">0</strong> lần. Cố lên!</p>
+    </main>
+    <script type="module" src="js/blocked.js"></script>
+  </body>
+</html>
